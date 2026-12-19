@@ -161,7 +161,7 @@ My approach combines **creative design intuition, clean software architecture, a
 | **Mobile App Development**  | Intermediate–Advanced | Cross-platform mobile development using Flutter & Dart                           |
 | **OOP & Data Structures**   |       Advanced        | Core computer science fundamentals, C++, Java, algorithms & clean architecture   |
 | **Database Architecture**   |       Advanced        | Relational schema design (MySQL), graph queries (Neo4j), and NoSQL (MongoDB)     |
-| **Client Satisfaction**     |        Expert         | 100+ successfully delivered projects across design, development, and consulting |
+| **Client Satisfaction**     |        Expert         | 30+ successfully delivered projects across design, development, and consulting |
 
 ---
 
